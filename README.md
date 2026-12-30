@@ -1,12 +1,12 @@
 # Mohammed Sabir (ProCraftKRD)
 
-Mobile & Full-Stack Software Developer • Erbil, Iraq
+IT Student & App Builder (1st in Cohort) • Erbil, Iraq
 
 [Portfolio](https://procraftkrd.cc.cd/) • [Email](mailto:mahammadswane@gmail.com) • [Telegram DM](https://t.me/c3hillachu) • [Telegram Channel](https://t.me/ProCraftKRD)
 
 ---
 
-Second-year Information Technology student (ranked **1st in cohort** at Erbil Polytechnic University — Koya Technical Institute) focused on native Android engineering, cross-platform mobile and web interfaces, and backend automation.
+Second-year Information Technology student (ranked **1st in cohort** at Erbil Polytechnic University — Koya Technical Institute), open to **summer training and junior engineering roles**. Focused on building practical Android, web, and desktop tools while strengthening core manual engineering and team workflows through summer training.
 
 Active focus areas: **commercial utilities**, **higher-education software**, and **Kurdish / multilingual tooling** (Sorani, Arabic, and English with full RTL/LTR parity).
 
