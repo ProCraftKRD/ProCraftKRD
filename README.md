@@ -8,7 +8,7 @@ Mobile & Full-Stack Software Developer • Erbil, Iraq
 
 Second-year Information Technology student (ranked **1st in cohort** at Erbil Polytechnic University — Koya Technical Institute) focused on native Android engineering, cross-platform mobile and web interfaces, and backend automation.
 
-Active focus areas: **offline-first commercial utilities**, **higher-education software**, and **Kurdish / multilingual tooling** (Sorani, Arabic, and English with full RTL/LTR parity).
+Active focus areas: **commercial utilities**, **higher-education software**, and **Kurdish / multilingual tooling** (Sorani, Arabic, and English with full RTL/LTR parity).
 
 ## Featured Projects
 
