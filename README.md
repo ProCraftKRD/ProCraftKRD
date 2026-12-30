@@ -2,7 +2,7 @@
 
 Mobile & Full-Stack Software Developer • Erbil, Iraq
 
-[Portfolio](https://procraftkrd.cc.cd/) • [GitHub](https://github.com/ProCraftKRD) • [Telegram](https://t.me/ProCraftKRD) • [Email](mailto:mahammadswane@gmail.com)
+[Portfolio](https://procraftkrd.cc.cd/) • [Email](mailto:mahammadswane@gmail.com) • [Telegram DM](https://t.me/c3hillachu) • [Telegram Channel](https://t.me/ProCraftKRD)
 
 ---
 
@@ -17,7 +17,7 @@ Active focus areas: **commercial utilities**, **higher-education software**, and
 | **[Zhmyrar](https://github.com/ProCraftKRD/Zhmyrar)** | Kotlin, Jetpack Compose, Room | Open Source (MIT) | Offline-first native Android app for warehouse material weighing, pricing, and Bluetooth/USB thermal receipt printing (`1.64 MB` R8 APK). |
 | **[EPU-Bologna-app](https://github.com/ProCraftKRD/EPU-Bologna-app)** | Kotlin, Material You | Closed Source *(Institutional)* | Native Android companion for Erbil Polytechnic University students — grade alerts, 8-hour absence tracking, and Moodle integration. Live demo available. |
 | **[ProLogic](https://github.com/ProCraftKRD/ProLogic)** | TypeScript, Electron | Open Source (MIT) | Digital logic simulator, truth-table generator, and Boolean math workbench for Windows (`273` passing tests). |
-| **[ChessCube-extension](https://github.com/ProCraftKRD/ChessCube-extension)** | JavaScript, React 18, WASM | Open Source | Trilingual Chrome MV3 extension for real-time chess board detection and local Stockfish 17.1 WASM analysis. |
+| **[ChessCube-extension](https://github.com/ProCraftKRD/ChessCube-extension)** | JavaScript, React 18, WASM | Open Source (GPL-3.0) | Trilingual Chrome MV3 extension for real-time chess board detection and local Stockfish 17.1 WASM analysis. |
 
 ## Core Technical Stack
 
